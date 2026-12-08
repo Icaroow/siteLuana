@@ -1,0 +1,46 @@
+# ---------- Dependências ----------
+node_modules/
+.pnpm-store/
+
+# ---------- Build do Astro ----------
+dist/
+.astro/
+.vercel/
+.netlify/
+.wrangler/
+
+# ---------- Variáveis de ambiente e segredos ----------
+# Nunca suba chaves, tokens ou senhas para o GitHub.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------- Logs ----------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ---------- Sistema operacional ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ---------- Editores ----------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# ---------- Fotos originais ----------
+# As fotos usadas no site ficam em src/assets/fotos/.
+# Cópias brutas (ex.: exportadas do WhatsApp) não devem ir para o repositório.
+originais/
+WhatsApp Image *

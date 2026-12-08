@@ -1,0 +1,137 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+import { site, whatsappLink } from '../config';
+
+const contato = site.emailPrivacidade
+  ? { href: `mailto:${site.emailPrivacidade}`, texto: site.emailPrivacidade }
+  : { href: whatsappLink, texto: 'pelo WhatsApp' };
+---
+
+<Layout
+  title={`Política de Privacidade · ${site.nome}`}
+  description={`Como ${site.nome} trata dados pessoais, conforme a Lei Geral de Proteção de Dados (LGPD).`}
+>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="logo">{site.nome}</a>
+      <a href="/" class="link-arrow">← Voltar ao site</a>
+    </div>
+  </header>
+
+  <main class="section legal">
+    <div class="container legal__body">
+      <p class="eyebrow">LGPD · Lei nº 13.709/2018</p>
+      <h1>Política de Privacidade</h1>
+      <p class="legal__meta">Última atualização: {site.privacidadeAtualizadaEm}</p>
+
+      <p>
+        Esta política explica, de forma simples, quais dados pessoais são tratados quando você visita este site
+        ou entra em contato comigo, para que servem e quais são os seus direitos.
+      </p>
+
+      <h2>1. Quem é a responsável pelos seus dados</h2>
+      <p>
+        A controladora dos dados é <strong>{site.nome}</strong>, {site.profissao.toLowerCase()}{site.crefito && ` (${site.crefito})`}, com atendimento em {site.cidade}. Para qualquer assunto sobre
+        seus dados pessoais, fale comigo <a href={contato.href} target="_blank" rel="noopener noreferrer">{contato.texto}</a>.
+      </p>
+
+      <h2>2. O que este site coleta</h2>
+      <p>Este site foi feito para coletar o mínimo possível:</p>
+      <ul>
+        <li>não usa cookies;</li>
+        <li>não tem formulários nem cadastro;</li>
+        <li>não usa ferramentas de estatística, anúncios ou rastreamento (como Google Analytics ou Pixel da Meta);</li>
+        <li>as fontes e imagens ficam no próprio site, sem chamadas a serviços de terceiros enquanto você navega.</li>
+      </ul>
+      <p>
+        A empresa que hospeda o site pode registrar automaticamente dados técnicos de acesso, como endereço IP,
+        data e hora e tipo de navegador. Esses registros servem para manter o site funcionando e protegido contra
+        ataques, e são tratados pela hospedagem conforme a política de privacidade dela.
+      </p>
+
+      <h2>3. Contato pelo WhatsApp</h2>
+      <p>
+        Ao clicar em um botão do WhatsApp, você sai deste site e é levado ao WhatsApp, serviço da Meta, que tem
+        política de privacidade própria. A partir daí, recebo os dados que você decidir me enviar, como nome,
+        número de telefone e o conteúdo das mensagens.
+      </p>
+      <p>Uso esses dados somente para:</p>
+      <ul>
+        <li>responder às suas dúvidas;</li>
+        <li>agendar, remarcar ou cancelar aulas e atendimentos;</li>
+        <li>realizar o atendimento, quando você se torna paciente ou aluna(o).</li>
+      </ul>
+
+      <h2>4. Por que posso tratar esses dados (bases legais)</h2>
+      <ul>
+        <li>
+          <strong>Contato e agendamento:</strong> procedimentos preliminares a um contrato, a seu pedido
+          (art. 7º, V, da LGPD).
+        </li>
+        <li>
+          <strong>Informações de saúde:</strong> são dados sensíveis. Só são tratados para a tutela da sua saúde,
+          em atendimento feito por profissional de saúde (art. 11, II, “f”), e para cumprir obrigações legais e
+          regulatórias da profissão, como o registro em prontuário (art. 11, II, “a”).
+        </li>
+      </ul>
+      <p>
+        Para marcar um horário, você não precisa enviar detalhes sobre a sua saúde pelo WhatsApp. Essas
+        informações são conversadas na avaliação.
+      </p>
+
+      <h2>5. Com quem os dados são compartilhados</h2>
+      <p>
+        Seus dados não são vendidos nem cedidos a ninguém. Eles só circulam pelo próprio WhatsApp, que é o meio
+        da conversa, e podem ser informados a autoridades quando a lei ou uma ordem judicial exigir.
+      </p>
+
+      <h2>6. Por quanto tempo os dados ficam guardados</h2>
+      <ul>
+        <li>
+          <strong>Quem só fez contato:</strong> as mensagens ficam guardadas apenas pelo tempo necessário para
+          responder e agendar, e depois são apagadas.
+        </li>
+        <li>
+          <strong>Pacientes:</strong> as informações do atendimento ficam no prontuário pelo prazo exigido pelas
+          normas do Conselho Federal de Fisioterapia e Terapia Ocupacional (COFFITO).
+        </li>
+      </ul>
+
+      <h2>7. Seus direitos</h2>
+      <p>Pela LGPD (art. 18), você pode pedir a qualquer momento:</p>
+      <ul>
+        <li>confirmação de que seus dados são tratados e acesso a eles;</li>
+        <li>correção de dados incompletos, errados ou desatualizados;</li>
+        <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;</li>
+        <li>portabilidade dos dados;</li>
+        <li>informação sobre com quem eles foram compartilhados;</li>
+        <li>eliminação dos dados, respeitados os prazos que a lei obriga a guardar (como o do prontuário).</li>
+      </ul>
+      <p>
+        Para exercer seus direitos, fale comigo <a href={contato.href} target="_blank" rel="noopener noreferrer">{contato.texto}</a>.
+        A resposta vem em até 15 dias. Se não ficar satisfeita(o), você também pode reclamar à Autoridade
+        Nacional de Proteção de Dados (<a href="https://www.gov.br/anpd" target="_blank" rel="noopener noreferrer">ANPD</a>).
+      </p>
+
+      <h2>8. Segurança</h2>
+      <p>
+        O site usa conexão criptografada (HTTPS), não tem banco de dados nem área de login, e bloqueia recursos
+        de terceiros. As conversas e o prontuário ficam com acesso restrito à profissional responsável.
+      </p>
+
+      <h2>9. Crianças e adolescentes</h2>
+      <p>
+        Atendimentos de menores de 18 anos são combinados com os pais ou responsáveis legais, que fornecem e
+        autorizam o uso dos dados necessários, no melhor interesse da criança ou do adolescente (art. 14).
+      </p>
+
+      <h2>10. Mudanças nesta política</h2>
+      <p>
+        Esta política pode ser atualizada. A data da última versão fica sempre no topo desta página.
+      </p>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

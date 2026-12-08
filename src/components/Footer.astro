@@ -1,0 +1,23 @@
+---
+import { site, instagramUsuario } from '../config';
+
+const ano = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>
+      © {ano} {site.nome} · {site.profissao}{site.crefito && ` · ${site.crefito}`}
+    </span>
+    <nav class="footer__links" aria-label="Links do rodapé">
+      <a href="/privacidade">Política de Privacidade</a>
+      {
+        instagramUsuario && (
+          <a href={`https://instagram.com/${instagramUsuario}`} target="_blank" rel="noopener noreferrer">
+            @{instagramUsuario}
+          </a>
+        )
+      }
+    </nav>
+  </div>
+</footer>
